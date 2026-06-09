@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "AI Chat Application"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Chatbox AI Chat"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Chatbox"
+    }
+  ]
+}
